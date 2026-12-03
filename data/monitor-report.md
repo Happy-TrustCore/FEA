@@ -1,15 +1,7 @@
 # FEA — daily opportunity check
 
-Run: 2026-12-02 00:10 UTC  
+Run: 2026-12-03 05:26 UTC  
 Checked: **14** opportunities · Date written into **4** places on the site
-
-## Broken links (3)
-
-These no longer load. Fix the URL or remove the card.
-
-- **daad** — URLError — https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
-- **hildedomin** — URLError — https://www.daad.de/en/studying-in-germany/scholarships/
-- **studienkolleg** — URLError — https://www.study-in-germany.de/en/
 
 ## Source pages changed (4)
 
