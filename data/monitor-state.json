@@ -4,97 +4,97 @@
     "status": 200,
     "hash": "acbc18c953a715ba",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "auw": {
     "url": "https://asian-university.org/admissions/",
     "status": 200,
     "hash": "7e125b74e54727dc",
     "deadline": "2027-01-31",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "daad": {
     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
     "status": 200,
     "hash": "435b82d51fbb2a9e",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "deutschlandstipendium": {
     "url": "https://www.deutschlandstipendium.de/",
     "status": 200,
     "hash": "5b848eedd6276d93",
     "deadline": "2026-10-15",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "dwgerman": {
     "url": "https://learngerman.dw.com/",
     "status": 200,
-    "hash": "fb5a7285d1b160b3",
+    "hash": "eba76ce0becdbb97",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "edx": {
     "url": "https://www.edx.org/",
     "status": 200,
-    "hash": "00554d2740b2ab0d",
+    "hash": "8be92f454ad81550",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "freecodecamp": {
     "url": "https://www.freecodecamp.org/",
     "status": 200,
     "hash": "e3b0c44298fc1c14",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "garantiefonds": {
     "url": "https://www.obs-ev.de/",
     "status": 200,
     "hash": "e249bf61b496b4ce",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "hildedomin": {
     "url": "https://www.daad.de/en/studying-in-germany/scholarships/",
     "status": 200,
     "hash": "b525734e73bf30b9",
     "deadline": "2026-11-30",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "ihk": {
     "url": "https://www.ihk-lehrstellenboerse.de/",
     "status": 200,
-    "hash": "ff5ed65fd6514837",
+    "hash": "382df30f3c5ee630",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "integrationskurs": {
     "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html",
-    "status": 200,
+    "status": 0,
     "hash": "58ca1e8151b15d8d",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "makeit": {
     "url": "https://www.make-it-in-germany.com/en/",
     "status": 200,
-    "hash": "ade279dca0f81398",
+    "hash": "ee9dbdc952320606",
     "deadline": "rolling",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "studienkolleg": {
     "url": "https://www.study-in-germany.de/en/",
     "status": 200,
     "hash": "ab81f523fe138c6e",
     "deadline": "2026-11-15",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "uniassist": {
     "url": "https://www.uni-assist.de/en/",
     "status": 200,
     "hash": "22d1e69a961d61e5",
     "deadline": "2027-01-15",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   }
 }
