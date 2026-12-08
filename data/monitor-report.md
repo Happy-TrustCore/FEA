@@ -1,25 +1,17 @@
 # FEA — daily opportunity check
 
-Run: 2026-12-07 17:26 UTC  
+Run: 2026-12-08 17:00 UTC  
 Checked: **14** opportunities · Date written into **4** places on the site
 
-## Broken links (4)
-
-These no longer load. Fix the URL or remove the card.
-
-- **daad** — URLError — https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
-- **hildedomin** — URLError — https://www.daad.de/en/studying-in-germany/scholarships/
-- **integrationskurs** — URLError — https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html
-- **studienkolleg** — URLError — https://www.study-in-germany.de/en/
-
-## Source pages changed (4)
+## Source pages changed (5)
 
 Open each one and confirm the deadline and requirements.
 
-- **ausbildungba** — source page changed — https://www.arbeitsagentur.de/bildung/ausbildung
+- **daad** — source page changed — https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
+- **dwgerman** — source page changed — https://learngerman.dw.com/
 - **edx** — source page changed — https://www.edx.org/
+- **freecodecamp** — source page changed — https://www.freecodecamp.org/
 - **makeit** — source page changed — https://www.make-it-in-germany.com/en/
-- **uniassist** — source page changed — https://www.uni-assist.de/en/
 
 ## Deadlines passed (3)
 
