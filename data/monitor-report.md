@@ -1,6 +1,6 @@
 # FEA — daily opportunity check
 
-Run: 2026-12-13 20:12 UTC  
+Run: 2026-12-14 23:08 UTC  
 Checked: **14** opportunities · Date written into **4** places on the site
 
 ## Broken links (1)
@@ -9,10 +9,11 @@ These no longer load. Fix the URL or remove the card.
 
 - **ihk** — URLError — https://www.ihk-lehrstellenboerse.de/
 
-## Source pages changed (1)
+## Source pages changed (2)
 
 Open each one and confirm the deadline and requirements.
 
+- **edx** — source page changed — https://www.edx.org/
 - **makeit** — source page changed — https://www.make-it-in-germany.com/en/
 
 ## Deadlines passed (3)
