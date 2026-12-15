@@ -1,6 +1,6 @@
 # FEA — DAAD harvester
 
-Run: 2026-12-07 19:05 UTC
+Run: 2026-12-15 01:25 UTC
 
 Could not fetch or parse DAAD's data this run: **HTTPError: HTTP Error 403: Forbidden**
 
