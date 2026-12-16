@@ -30,14 +30,14 @@
   "dwgerman": {
     "url": "https://learngerman.dw.com/",
     "status": 200,
-    "hash": "ad24c4a058796736",
+    "hash": "dbfa6293b3d99737",
     "deadline": "rolling",
     "checked": "2026-12-16"
   },
   "edx": {
     "url": "https://www.edx.org/",
     "status": 200,
-    "hash": "4de4adb42c53bda0",
+    "hash": "a14ceeb8641fa617",
     "deadline": "rolling",
     "checked": "2026-12-16"
   },
@@ -79,7 +79,7 @@
   "makeit": {
     "url": "https://www.make-it-in-germany.com/en/",
     "status": 200,
-    "hash": "600dfb6638164bac",
+    "hash": "f6ff3067d93bace4",
     "deadline": "rolling",
     "checked": "2026-12-16"
   },
@@ -92,8 +92,8 @@
   },
   "uniassist": {
     "url": "https://www.uni-assist.de/en/",
-    "status": 0,
-    "hash": "f0d31e786ae2a7ac",
+    "status": 200,
+    "hash": "fbe19208ca3f1f27",
     "deadline": "2027-01-15",
     "checked": "2026-12-16"
   }
