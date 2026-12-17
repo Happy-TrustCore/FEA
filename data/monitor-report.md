@@ -1,25 +1,21 @@
 # FEA — daily opportunity check
 
-Run: 2026-12-16 16:13 UTC  
-Checked: **14** opportunities · Date written into **0** places on the site
+Run: 2026-12-17 11:51 UTC  
+Checked: **14** opportunities · Date written into **4** places on the site
 
-## Broken links (4)
+## Broken links (1)
 
 These no longer load. Fix the URL or remove the card.
 
-- **daad** — HTTP 403 — https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/
-- **hildedomin** — HTTP 403 — https://www.daad.de/en/studying-in-germany/scholarships/
 - **ihk** — URLError — https://www.ihk-lehrstellenboerse.de/
-- **studienkolleg** — HTTP 403 — https://www.study-in-germany.de/en/
 
-## Source pages changed (4)
+## Source pages changed (3)
 
 Open each one and confirm the deadline and requirements.
 
-- **dwgerman** — source page changed — https://learngerman.dw.com/
 - **edx** — source page changed — https://www.edx.org/
 - **makeit** — source page changed — https://www.make-it-in-germany.com/en/
-- **uniassist** — source page changed — https://www.uni-assist.de/en/
+- **studienkolleg** — source page changed — https://www.study-in-germany.de/en/
 
 ## Deadlines passed (3)
 
