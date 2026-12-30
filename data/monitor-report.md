@@ -1,6 +1,6 @@
 # FEA — daily opportunity check
 
-Run: 2026-12-29 13:49 UTC  
+Run: 2026-12-30 13:01 UTC  
 Checked: **14** opportunities · Date written into **4** places on the site
 
 ## Broken links (1)
